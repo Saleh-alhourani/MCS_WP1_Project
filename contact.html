@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا — دليل فعاليات الجامعة</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="assets/img/logo.svg">
+</head>
+<body>
+  <div id="pageLoader">
+    <div class="loader-ring"></div>
+    <div class="loader-text">جارِ التحميل…</div>
+  </div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg sticky-top shadow-sm">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <img src="assets/img/logo.svg" alt="شعار الدليل" class="brand-logo">
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+            <li class="nav-item"><a class="nav-link" href="events.html">كل الفعاليات</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">اتصل بنا</a></li>
+          </ul>
+          <button id="themeToggle" class="btn btn-outline-secondary" title="الوضع الليلي">🌙</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-4">
+    <div class="page-header text-center mb-4">
+      <h1 class="mb-1">اتصل بنا</h1>
+      <p class="mb-0 opacity-75">يسعدنا تواصلك واقتراحاتك حول الفعاليات</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-7">
+        <div class="card p-4">
+          <div id="formAlert" class="alert d-none" role="alert"></div>
+
+          <form id="contactForm" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">الاسم <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="name" name="name" placeholder="اسمك الكامل">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">البريد الإلكتروني <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="example@mail.com">
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">الرسالة <span class="text-danger">*</span></label>
+              <textarea class="form-control" id="message" name="message" rows="4" placeholder="اكتب رسالتك..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-brand">إرسال</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card p-4 h-100">
+          <h2 class="h5 mb-3">معلومات التواصل</h2>
+          <p class="mb-2">📧 <strong>البريد العام:</strong> events@svuonline.org</p>
+          <p class="mb-2">📞 <strong>الهاتف:</strong> ‎+963 000 000</p>
+          <p class="mb-3">📍 <strong>العنوان:</strong> الجامعة الافتراضية السورية</p>
+          <h3 class="h6">حسابات السوشيال</h3>
+          <a href="#" class="me-2">فيسبوك</a>
+          <a href="#" class="me-2">تويتر</a>
+          <a href="#">إنستغرام</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container py-4">
+      <hr>
+      <p class="text-center text-muted small mb-1">فريق المشروع: صالح الحوراني (411720) • رأد منيف (440692)</p>
+      <p class="text-center text-muted small mb-0">© 2026 دليل فعاليات الجامعة الافتراضية — جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" class="btn btn-brand" title="للأعلى">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/events-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
